@@ -11,3 +11,5 @@ jobs:
         with:
           node-version: '22'
       - run: node --experimental-strip-types test.ts
+
+      - run: node --experimental-strip-types ads.test.ts
